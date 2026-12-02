@@ -1,6 +1,6 @@
 # CoDiP
 
-##Correlation-Aware Visual Distribution Modeling for Generalizable Vision-Language Prompt Learning
+## Correlation-Aware Visual Distribution Modeling for Generalizable Vision-Language Prompt Learning
 
 This repository provides the implementation of CoDiP, a framework for generalizable vision-language prompt learning based on correlation-aware visual distribution modeling.
 
