@@ -1,6 +1,10 @@
 # CoDiP
 
-Code for prompt learning with hybrid statistical perturbation. The task configurations use ViT-B/16 and hybrid perturbation with **rho = 0.8**. The perturbation is applied only during training.
+Correlation-Aware Visual Distribution Modeling for Generalizable Vision-Language Prompt Learning
+
+This repository provides the implementation of CoDiP, a framework for generalizable vision-language prompt learning based on correlation-aware visual distribution modeling.
+
+The implementation uses the ViT-B/16 backbone and incorporates hybrid statistical perturbation during training to improve generalization.
 
 ## Requirements
 
